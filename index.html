@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="left-side">
+            <form class="registration-form">
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="firstName">First name:</label>
+                        <input type="text" name="firstName" id="firstName">
+                        <span class="error-message" id="firstNameError"></span>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="lastName">Last name:</label>
+                        <input type="text" name="lastName" id="lastName">
+                        <span class="error-message" id="lastNameError"></span>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="username">Username:</label>
+                    <input type="text" name="username" id="username" value="">
+                    <span class="error-message" id="usernameError"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" value="">
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                
+                <div class="input-group">
+                    <label for="phone">Mobile number:</label>
+                    <input type="tel" name="mobile" id="mobile" value="">
+                </div>    
+                
+                <div class="input-group">
+                    <label>Birthday:</label>
+                    <div class="birthdate-container">
+                        <select name="day" id="day"></select>
+                        <select name="month" id="month"></select>
+                        <select name="year" id="year"></select>
+                    </div>
+                    <span class="error-message" id="birthdayError"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="country">Country:</label>
+                    <select name="country" id="country"></select>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" id="password" value=""> 
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+                
+                <div class="input-group">
+                    <label for="confirm">Confirm your password:</label>
+                    <input type="password" name="confirm" id="confirm" value="">
+                    <span class="error-message" id="confirmError"></span>
+                </div>                       
+                
+                <input type="submit" name="submit" id="submit" value="Sign Up">
+            </form>
+        </div>
+        <div class="right-side">
+            <h1>Create an account</h1>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

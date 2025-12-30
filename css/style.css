@@ -1,0 +1,136 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f3e6f5;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    display: flex;
+    width: 1080px;
+    height: 560px;
+    background: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.right-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+    position: relative;
+    background-color: black;
+}
+
+.right-side::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url('/images/image.png');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
+}
+
+.right-side h1 {
+    position: relative;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.left-side {
+    background-color: white;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.registration-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.input-row {
+    display: flex;
+    gap: 15px;
+}
+
+.input-row .input-group {
+    flex: 1;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    padding: 0 5px;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-size: 0.8rem;
+    margin-bottom: 1px;
+    color: #444;
+}
+
+.input-group input, 
+.input-group select {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.birthdate-container {
+    display: flex;
+    gap: 10px;;
+}
+
+#submit {
+    width: auto;
+    align-self: center;
+    padding: 12px 30px;
+    background-color: #6f42c1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#submit:hover {
+    background-color: #59359a;
+}
+
+.error-message {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    color: #e74c3c;
+    font-size: 0.55rem;
+    padding: 3px 4px;
+    border-radius: 4px;
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+
+.input-group input.input-error,
+.input-group select.input-error {
+    border: 2px solid #e74c3c;
+}
